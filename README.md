@@ -7,6 +7,7 @@ I am a first-year CSE student interested in AI/ML.
 - Learn Git and GitHub.
 - Understand open-source development.
 - Participate in KWoC.
+- Participate in SWoC.
 - Prepare for GSoC.
 
 ## Current Progress
